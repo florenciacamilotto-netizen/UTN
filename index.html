@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Comentarios -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercitación HTML</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+    </style>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<!-- TÍTULO
+<main>
+    <section class="aside-form">
+        <h1>HTML: HyperText Markut</h1>
+    </section>
+</main>
+-->
+
+<body>
+    <header>
+        <nav class="header_navigation-bar">
+            <div class="header_logo">
+                <a href="#"></a>
+                <img src="logo.png" alt="logo">
+            </div>
+        </nav>
+        <nav>
+            <button>
+                <span>
+                    <a href="#">HTML
+                        <img src="arrow.svg" alt="html" class="header_icon">
+                    </a>
+                </span>
+            </button>
+            <button>
+                <span>
+                    <a href="#">CSS
+                        <img src="arrow.svg" alt="css" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#">JavaScript
+                        <img src="arrow.svg" alt="javascript" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#">Web APIs
+                        <img src="arrow.svg" alt="web-apis" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#">All
+                        <img src="arrow.svg" alt="all" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#">
+                        <img src="learn.svg" alt="html" class="header_icon">
+                        Learn
+                        <img src="arrow.svg" alt="learn" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#">
+                        <img src="tools.svg" alt="html" class="header_icon">
+                        Tools
+                        <img src="arrow.svg" alt="tools" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#">About
+                        <img src="arrow.svg" alt="about" class="header_icon">
+                    </a>
+                </span>
+            </button>
+
+            <button>
+                <span>
+                    <a href="#" class="header_blog-icon">Blog</a>
+                </span>
+            </button>
+        </nav>
+
+        <nav>
+            <button class="header_search-button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                        stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="m21 21-4.34-4.34"></path>
+                        <circle cx="11" cy="11" r="8"></circle>
+                </svg>
+            </button>
+            <button class="header_sign-out">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17.5" height="17.5" fill="none" stroke="currentColor"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"
+                    class="header_icon-salida">
+                    <path d="m10 17 5-5-5-5m5 5H3m12-9h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                </svg>
+        </nav>
+
+        <nav>
+
+        </nav>
+    </header>
+    <div class="header_headline">
+        <span>Tecnología web para desarrolladores > HTML: Lenguajes de etiquetas de hipertexto</span>
+    </div>
+    <aside>
+        <form class="aside-format">
+            <label for="buscador" class="buscador-label">
+                Escribe para buscar el blog
+            </label>
+            <input class="input" type="text" placeholder="Filter" id="buscador">
+        </form>
+        <nav>
+            <ul class="body_list">
+                <h4>HTML</h4>
+                <!-- Sección Guides -->
+                <li>Guides</li>
+                <ol><a href="#">Cheatsheet</a></ol>
+                <ol><a href="#">Comments</a></ol>
+                <ol><a href="#">Constraint validation</a></ol>
+                <ol><a href="#">Content categories</a></ol>
+                <ol><a href="#">Date and time formats</a></ol>
+                <ol><a href="#">Microdata</a></ol>
+                <ol><a href="#">Microformats</a></ol>
+                <ol><a href="#">Quirks and standars modes</a></ol>
+                <ol><a href="#">Responsive images</a></ol>
+            </ul>
+            <ul>
+                <h4>How to</h4>
+            </ul>
+            <!-- Sección How to -->
+            <ol><a href="#">Define terms with HTML</a></ol>
+            <ol><a href="#">Use data attributes</a></ol>
+            <ol><a href="#">Use cross-origin images</a></ol>
+            <ol><a href="#">Add a hitmap on top of an image</a></ol>
+            <ol><a href="#">Author fast-loading HTML pages</a></ol>
+            <ol><a href="#">Add JavaScript</a></ol>
+            <ul>
+                <h4>Reference</h4>
+            </ul>
+            <ul>
+                <li>Elements</li>
+            </ul>
+            <ol><a href="#">&lt;a&gt;</a></ol>
+            <ol><a href="#">&lt;abbr&gt;</a></ol>
+            <ol><a href="#">&lt;acronym&gt;</a></ol>
+            <ol><a href="#">&lt;address&gt;</a></ol>
+            <ol><a href="#">&lt;area&gt;</a></ol>
+            <ol><a href="#">&lt;article&gt;</a></ol>
+            <ol><a href="#">&lt;aside&gt;</a></ol>
+            <ol><a href="#">&lt;audio&gt;</a></ol>
+            <ol><a href="#">&lt;b&gt;</a></ol>
+            <ol><a href="#">&lt;base&gt;</a></ol>
+            <ol><a href="#">&lt;bdi&gt;</a></ol>
+            <ol><a href="#">&lt;bdo&gt;</a></ol>
+            <ol><a href="#">&lt;big&gt;</a></ol>
+            <ol><a href="#">&lt;blockquote&gt;</a></ol>
+            <ol><a href="#">&lt;body&gt;</a></ol>
+            <ol><a href="#">&lt;br&gt;</a></ol>
+            <ol><a href="#">&lt;button&gt;</a></ol>
+            <ol><a href="#">&lt;canvas&gt;</a></ol>
+            <ol><a href="#">&lt;caption&gt;</a></ol>
+            <ol><a href="#">&lt;center&gt;</a></ol>
+            <ol><a href="#">&lt;cite&gt;</a></ol>
+            <ol><a href="#">&lt;code&gt;</a></ol>
+            <ol><a href="#">&lt;col&gt;</a></ol>
+            <ol><a href="#">&lt;colgroup&gt;</a></ol>
+            <ol><a href="#">&lt;data&gt;</a></ol>
+            <ol><a href="#">&lt;datalist&gt;</a></ol>
+            <ol><a href="#">&lt;dd&gt;</a></ol>
+            <ol><a href="#">&lt;del&gt;</a></ol>
+            <ol><a href="#">&lt;details&gt;</a></ol>
+            <ol><a href="#">&lt;dfn&gt;</a></ol>
+            <ol><a href="#">&lt;dialog&gt;</a></ol>
+            <ol><a href="#">&lt;dir&gt;</a></ol>
+            <ol><a href="#">&lt;div&gt;</a></ol>
+            <ol><a href="#">&lt;dl&gt;</a></ol>
+            <ol><a href="#">&lt;dt&gt;</a></ol>
+            <ol><a href="#">&lt;em&gt;</a></ol>
+            <ol><a href="#">&lt;embed&gt;</a></ol>
+            <ol><a href="#">&lt;fencedfram&gt;</a></ol>
+            <ol><a href="#">&lt;fieldset&gt;</a></ol>
+            <ol><a href="#">&lt;figcaption&gt;</a></ol>
+            <ol><a href="#">&lt;figure&gt;</a></ol>
+            <ol><a href="#">&lt;font&gt;</a></ol>
+            <ol><a href="#">&lt;footer&gt;</a></ol>
+            <ol><a href="#">&lt;form&gt;</a></ol>
+            <ol><a href="#">&lt;frame&gt;</a></ol>
+            <ol><a href="#">&lt;framset&gt;</a></ol>
+            <ol><a href="#">&lt;h1&gt;</a></ol>
+            <ol><a href="#">&lt;head&gt;</a></ol>
+            <ol><a href="#">&lt;header&gt;</a></ol>
+            <ol><a href="#">&lt;hgroup&gt;</a></ol>
+            <ol><a href="#">&lt;hr&gt;</a></ol>
+            <ol><a href="#">&lt;html&gt;</a></ol>
+            <ol><a href="#">&lt;i&gt;</a></ol>
+            <ol><a href="#">&lt;iframe&gt;</a></ol>
+            <ol><a href="#">&lt;img&gt;</a></ol>
+            <ol><a href="#">&lt;input&gt;</a></ol>
+            <ol><a href="#">&lt;ins&gt;</a></ol>
+            <ol><a href="#">&lt;kbd&gt;</a></ol>
+            <ol><a href="#">&lt;label&gt;</a></ol>
+            <ol><a href="#">&lt;legend&gt;</a></ol>
+            <ol><a href="#">&lt;li&gt;</a></ol>
+            <ol><a href="#">&lt;link&gt;</a></ol>
+            <ol><a href="#">&lt;main&gt;</a></ol>
+            <ol><a href="#">&lt;map&gt;</a></ol>
+            <ol><a href="#">&lt;mark&gt;</a></ol>
+            <ol><a href="#">&lt;marquee&gt;</a></ol>
+            <ol><a href="#">&lt;menu&gt;</a></ol>
+            <ol><a href="#">&lt;meta&gt;</a></ol>
+            <ol><a href="#">&lt;ameter&gt;</a></ol>
+            <ol><a href="#">&lt;nav&gt;</a></ol>
+            <ol><a href="#">&lt;nobr&gt;</a></ol>
+            <ol><a href="#">&lt;noembed&gt;</a></ol>
+            <ol><a href="#">&lt;noframes&gt;</a></ol>
+            <ol><a href="#">&lt;noscript&gt;</a></ol>
+            <ol><a href="#">&lt;object&gt;</a></ol>
+            <ol><a href="#">&lt;ol&gt;</a></ol>
+            <ol><a href="#">&lt;optgroup&gt;</a></ol>
+            <ol><a href="#">&lt;option&gt;</a></ol>
+            <ol><a href="#">&lt;output&gt;</a></ol>
+            <ol><a href="#">&lt;p&gt;</a></ol>
+            <ol><a href="#">&lt;param&gt;</a></ol>
+            <ol><a href="#">&lt;picture&gt;</a></ol>
+            <ol><a href="#">&lt;plaintext&gt;</a></ol>
+            <ol><a href="#">&lt;pre&gt;</a></ol>
+            <ol><a href="#">&lt;progress&gt;</a></ol>
+            <ol><a href="#">&lt;q&gt;</a></ol>
+            <ol><a href="#">&lt;rb&gt;</a></ol>
+            <ol><a href="#">&lt;rp&gt;</a></ol>
+            <ol><a href="#">&lt;rt&gt;</a></ol>
+            <ol><a href="#">&lt;rtc&gt;</a></ol>
+            <ol><a href="#">&lt;ruby&gt;</a></ol>
+            <ol><a href="#">&lt;s&gt;</a></ol>
+            <ol><a href="#">&lt;samp&gt;</a></ol>
+            <ol><a href="#">&lt;script&gt;</a></ol>
+            <ol><a href="#">&lt;search&gt;</a></ol>
+            <ol><a href="#">&lt;section&gt;</a></ol>
+            <ol><a href="#">&lt;select&gt;</a></ol>
+            <ol><a href="#">&lt;selectedcontent&gt;</a></ol>
+            <ol><a href="#">&lt;slot&gt;</a></ol>
+            <ol><a href="#">&lt;small&gt;</a></ol>
+            <ol><a href="#">&lt;source&gt;</a></ol>
+            <ol><a href="#">&lt;span&gt;</a></ol>
+            <ol><a href="#">&lt;strike&gt;</a></ol>
+            <ol><a href="#">&lt;strong&gt;</a></ol>
+            <ol><a href="#">&lt;style&gt;</a></ol>
+            <ol><a href="#">&lt;sub&gt;</a></ol>
+            <ol><a href="#">&lt;summary&gt;</a></ol>
+            <ol><a href="#">&lt;sup&gt;</a></ol>
+            <ol><a href="#">&lt;table&gt;</a></ol>
+            <ol><a href="#">&lt;tbody&gt;</a></ol>
+            <ol><a href="#">&lt;td&gt;</a></ol>
+            </ol>
+            <ol><a href="#">&lt;tfoot&gt;</a></ol>
+            <ol><a href="#">&lt;th&gt;</a></ol>
+            <ol><a href="#">&lt;thead&gt;</a></ol>
+            <ol><a href="#">&lt;time&gt;</a></ol>
+            <ol><a href="#">&lt;title&gt;</a></ol>
+            <ol><a href="#">&lt;tr&gt;</a></ol>
+            <ol><a href="#">&lt;track&gt;</a></ol>
+            <ol><a href="#">&lt;tt&gt;</a></ol>
+            <ol><a href="#">&lt;u&gt;</a></ol>
+            <ol><a href="#">&lt;ul&gt;</a></ol>
+            <ol><a href="#">&lt;var&gt;</a></ol>
+            <ol><a href="#">&lt;video&gt;</a></ol>
+            <ol><a href="#">&lt;wbr&gt;</a></ol>
+            <ol><a href="#">&lt;xmp&gt;</a></ol>
+            </ul>
+            <ul>
+                <li>Attributes</li>
+                <li>Global Attributes</li>
+                <li>Attributes by element</li>
+                <li>Attribute values</li>
+            </ul>
+        </nav>
+    </aside>
+</body>
+
+<footer></footer>
+
+</html>
