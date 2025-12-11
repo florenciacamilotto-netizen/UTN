@@ -15,117 +15,99 @@
 
 <!-- TÍTULO
 <main>
-    <section class="aside-form">
+    <section>
         <h1>HTML: HyperText Markut</h1>
     </section>
 </main>
 -->
 
 <body>
+    <div class="header__headline"></div>
     <header>
-        <nav class="header_navigation-bar">
-            <div class="header_logo">
+        <nav>
+            <div>
                 <a href="#"></a>
                 <img src="logo.png" alt="logo">
             </div>
         </nav>
         <nav>
-            <button>
-                <span>
+            <ul class="header__navigation-bar">
+                <li class="header__menu">
                     <a href="#">HTML
-                        <img src="arrow.svg" alt="html" class="header_icon">
+                        <img src="arrow.svg" alt="html" class="header__section">
                     </a>
-                </span>
-            </button>
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">CSS
-                        <img src="arrow.svg" alt="css" class="header_icon">
+                        <img src="arrow.svg" alt="css" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">JavaScript
-                        <img src="arrow.svg" alt="javascript" class="header_icon">
+                        <img src="arrow.svg" alt="javascript" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">Web APIs
-                        <img src="arrow.svg" alt="web-apis" class="header_icon">
+                        <img src="arrow.svg" alt="web-apis" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">All
-                        <img src="arrow.svg" alt="all" class="header_icon">
+                        <img src="arrow.svg" alt="all" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">
-                        <img src="learn.svg" alt="html" class="header_icon">
+                        <img src="learn.svg" alt="html" class="header__section">
                         Learn
-                        <img src="arrow.svg" alt="learn" class="header_icon">
+                        <img src="arrow.svg" alt="learn" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">
-                        <img src="tools.svg" alt="html" class="header_icon">
+                        <img src="tools.svg" alt="html" class="header__section">
                         Tools
-                        <img src="arrow.svg" alt="tools" class="header_icon">
+                        <img src="arrow.svg" alt="tools" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
+                </li>
+                <li class="header__menu">
                     <a href="#">About
-                        <img src="arrow.svg" alt="about" class="header_icon">
+                        <img src="arrow.svg" alt="about" class="header__section">
                     </a>
-                </span>
-            </button>
-
-            <button>
-                <span>
-                    <a href="#" class="header_blog-icon">Blog</a>
-                </span>
-            </button>
+                </li>
+                <li class="header__menu">
+                    <a href="#" class="header__section-blog">Blog</a>
+                </li>
+            </ul>
         </nav>
-
         <nav>
-            <button class="header_search-button">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+            <ul class="header__navigation-bar-right">
+                <li class="header__search-button">
+                    <div>
+                        ___
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
                         stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
                         <path d="m21 21-4.34-4.34"></path>
                         <circle cx="11" cy="11" r="8"></circle>
-                </svg>
-            </button>
-            <button class="header_sign-out">
+                    </svg>
+                </li>
+        </nav>
+        <nav>
+            <li class="header__sign-out">
                 <svg xmlns="http://www.w3.org/2000/svg" width="17.5" height="17.5" fill="none" stroke="currentColor"
                     stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"
-                    class="header_icon-salida">
+                    class="header__icon-salida">
                     <path d="m10 17 5-5-5-5m5 5H3m12-9h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
                 </svg>
-        </nav>
-
-        <nav>
-
+            </li>
+            </ul>
         </nav>
     </header>
-    <div class="header_headline">
-        <span>Tecnología web para desarrolladores > HTML: Lenguajes de etiquetas de hipertexto</span>
+    <div class="header__headline">
+        <span class="header__headline-text">Tecnología web para desarrolladores > HTML: Lenguajes de etiquetas de
+            hipertexto</span>
     </div>
     <aside>
         <form class="aside-format">

@@ -1,89 +1,101 @@
 /* Comentarios */
 
-*{
+* {
     box-sizing: border-box;
-    color: black;
     font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
     font-weight: 400;
 }
 
-a{
-    font-size: 16px;
-    place-items: center;
-    text-decoration: none;
-}
-
-.header_search-button{
-    align-items: right;
-    border: 1px solid #DFE1E2;
-    border-radius: 50px;
-    height: 33.6px;
-    padding: 4px 4px 4px 12px;
-    width: 80px;
-}
-
-.header_blog-icon{
-    padding: 8px 11.2px;
-    text-decoration: underline;
-}
-
-button{
+header {
     align-items: center;
-    background-color: white;
-    border: none;
-    gap: 0;
-    justify-content: center;
-    padding: 8px 11.2px;
-}
-
-button:hover{
-    font-style: #2882c4;
-    background-color: #ECF4FC;
-}
-
-header{
-    align-items: center;
-    border: 1px solid black;
     display: flex;
-    flex-direction: row;
-    gap: 0;
     justify-content: space-between;
-}
-
-.header_headline{
-    align-items: center;
-    background-color: #f7f7f8;
-    justify-content: center;
-    height: 36.8px;
     padding: 0px 16px;
 }
 
-.header_icon{
+.header__section-blog {
+    text-decoration: underline;
+}
+
+.header__navigation-bar {
+    display: flex;
+}
+
+
+.header__menu {
     align-items: center;
+    background-color: white;
+    border: none;
+    color: black;
     justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 8px 11.2px;
+}
+
+.header__menu:hover {
+    background-color: #ECF4FC;
+    color: #2882c4;
+}
+
+.header__section {
     width: 20px;
     height: 20px;
 }
 
-img{
+.header__search-button {
+    border: 1px solid #DFE1E2;
+    border-radius: 100px;
+    display: flex;
+    height: 33.6px;
+    width: 80px;
+}
+
+.header__sign-out {
+    list-style: none;
+}
+
+.header__headline {
+    align-items: center;
+    background-color: #f7f7f8;
+    border: 1px solid #DFE1E2;
+    display: flex;
+    height: 36.8px;
+    padding: 0px 16px;
+}
+
+.header__headline-text {
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+a {
+    align-items: center;
+    display: flex;
+    font-size: 16px;
+    gap: 2px;
+    text-decoration: none;
+}
+
+img {
     align-items: center;
     justify-content: center;
     width: 83px;
     height: 24px;
 }
 
-nav{
-    padding: 12px 16px;
-    size: 1270.4px 66px;
-}
-
-span{
-    align-items: center;
-    justify-content: center;
-}
-
 .buscador-label {
     display: none;
+}
+
+@media screen and (max-width: 1280px) {
+    .header__menu{
+        display: none;
+    {}{{}}
+
+@media (width < 770px) {
+    
 }
